@@ -160,7 +160,7 @@ public class ArtifactoryPluginResource extends AbstractToolPluginResource implem
 	}
 
 	@Override
-	public void link(final int subscription) throws IOException {
+	public void link(final int subscription) {
 		validateRegistry(subscriptionResource.getParameters(subscription));
 	}
 
